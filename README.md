@@ -80,7 +80,7 @@ Built to stay fast.
 
 ### Chrome Web Store
 
-1. Install **KickFa** from the Chrome Web Store.
+1. Install **KickFa** from the [Chrome Web Store](https://chromewebstore.google.com/detail/kickfa-%E2%80%94-farsi-font-for-k/bmaiookpdoiapncfonnjcnbadjdebaaa?authuser=0&hl=en).
 2. Click **Add to Chrome**.
 3. (Optional) Pin the extension for quick access.
 4. Open **Kick.com**.
@@ -88,7 +88,7 @@ Built to stay fast.
 
 ### Manual Installation
 
-1. Download the latest release from the **Releases** page.
+1. Download the latest release from the [Releases](https://github.com/ASHY7z/KickFa-extension/releases) page.
 2. Extract the downloaded ZIP file.
 3. Open Chrome and navigate to:
 
@@ -107,7 +107,7 @@ chrome://extensions/
 
 ### Edge Add-ons
 
-1. Install **KickFa** from the Microsoft Edge Add-ons Store.
+1. Install **KickFa** from the [Chrome Web Store](https://chromewebstore.google.com/detail/kickfa-%E2%80%94-farsi-font-for-k/bmaiookpdoiapncfonnjcnbadjdebaaa?authuser=0&hl=en).
 2. Click **Get**.
 3. (Optional) Pin the extension.
 4. Open **Kick.com**.
@@ -115,7 +115,7 @@ chrome://extensions/
 
 ### Manual Installation
 
-1. Download the latest release from the **Releases** page.
+1. Download the latest release from the [Releases](https://github.com/ASHY7z/KickFa-extension/releases) page.
 2. Extract the ZIP archive.
 3. Open Microsoft Edge and navigate to:
 
@@ -292,7 +292,7 @@ KickFa به گونه‌ای طراحی شده است که در کنار محبو
 
 ### نصب از Chrome Web Store
 
-1. افزونه **KickFa** را از Chrome Web Store نصب کنید.
+1. افزونه **KickFa** را از [Chrome Web Store](https://chromewebstore.google.com/detail/kickfa-%E2%80%94-farsi-font-for-k/bmaiookpdoiapncfonnjcnbadjdebaaa?authuser=0&hl=en) نصب کنید.
 2. روی **Add to Chrome** کلیک کنید.
 3. (اختیاری) افزونه را به نوار ابزار مرورگر سنجاق (Pin) کنید.
 4. وارد **Kick.com** شوید.
@@ -300,7 +300,7 @@ KickFa به گونه‌ای طراحی شده است که در کنار محبو
 
 ### نصب دستی
 
-1. آخرین نسخه را از صفحه **Releases** دانلود کنید.
+1. آخرین نسخه را از صفحه [Releases](https://github.com/ASHY7z/KickFa-extension/releases) دانلود کنید.
 2. فایل ZIP را استخراج (Extract) کنید.
 3. مرورگر Chrome را باز کرده و وارد آدرس زیر شوید:
 
@@ -319,7 +319,7 @@ chrome://extensions/
 
 ### نصب از Microsoft Edge Add-ons
 
-1. افزونه **KickFa** را از فروشگاه Microsoft Edge Add-ons نصب کنید.
+1. افزونه **KickFa** را از فروشگاه [Chrome Web Store](https://chromewebstore.google.com/detail/kickfa-%E2%80%94-farsi-font-for-k/bmaiookpdoiapncfonnjcnbadjdebaaa?authuser=0&hl=en) نصب کنید.
 2. روی **Get** کلیک کنید.
 3. (اختیاری) افزونه را به نوار ابزار مرورگر سنجاق کنید.
 4. وارد **Kick.com** شوید.
@@ -327,7 +327,7 @@ chrome://extensions/
 
 ### نصب دستی
 
-1. آخرین نسخه را از صفحه **Releases** دانلود کنید.
+1. آخرین نسخه را از صفحه [Releases](https://github.com/ASHY7z/KickFa-extension/releases) دانلود کنید.
 2. فایل ZIP را استخراج کنید.
 3. مرورگر Microsoft Edge را باز کرده و وارد آدرس زیر شوید:
 
