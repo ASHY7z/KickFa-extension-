@@ -1,327 +1,423 @@
 # 🚀 KickFa-extension
 
-A browser extension that allows Kick.com users to customize their chat experience by changing chat fonts.
+KickFa is a modern browser extension that enhances your **Kick.com** experience with powerful customization tools, smart playback controls, and high-quality chat improvements.
 
-KickFa-extension adds support for Persian and English fonts on **Kick.com chat** and **dashboard.kick.com**, making messages easier to read and allowing users to personalize their viewing experience.
+Built with performance and simplicity in mind, KickFa gives you more control over how Kick looks and behaves while remaining lightweight and fully integrated with the platform.
+
+Whether you're watching streams, moderating chat, or simply browsing Kick, KickFa helps create a cleaner, faster, and more personalized experience.
+
+---
+<p align="center">
+  <img src="kickfa-extension-v1.0.0-beta/icons/screenshots/logo.png" width="100%" alt="KickFa Banner">
+</p>
+
+
+
+## 🎨 Chat Customization
+
+Personalize the appearance of Kick chat.
+
+- 4+ Persian fonts
+- 4+ English fonts
+- Independent Persian & English font selection
+- Live font preview
+- Better readability for bilingual chats
+- Instant font switching
+- Automatically saves your preferences
 
 ---
 
-# 📸 Preview
+## ⚙️ Personalization
 
-  <img src="kickfa-extension-v1.0.0-beta/icons/screenshots/settings.png" 
-       width="48%" 
-       style="vertical-align: top;" 
-       alt="Settings">
-</div>
+Customize Kick the way you like.
 
----
-
-# ✨ Features
-
-- 🎨 Change Kick.com chat fonts
-- 🌐 Support Persian and English fonts
-- ⚙️ Easy font switching through extension settings
-- 📂 Custom font loading from extension files
-- ⚡ Lightweight and simple design
-- 💬 Works with Kick.com chat and dashboard.kick.com
-- 🔄 Compatible with Kick chat customization systems
-
+- Enable or disable KickFa instantly
+- Clean and modern settings interface
+- Bilingual interface (English & Persian)
+- Real-time settings preview
+- Automatic configuration saving
 
 ---
 
-# 🔤 Supported Fonts
+## 🤝 Extension Compatibility
 
-Currently supported fonts:
+KickFa is designed to work alongside the most popular Kick extensions.
 
-- Vazirmatn
-- Shabnam
-- IBM Plex Sans
-- Inter
+Fully compatible with:
 
-More fonts may be added in future updates.
+- ✅ Kick.com
+- ✅ 7TV
+- ✅ NipahTV
 
+All customization features continue to work while using these extensions.
+
+No additional configuration is required.
 
 ---
 
-# 📦 Requirements
+## ⚡ Performance
 
-Before installing KickFa-extension, make sure you have **one** of these extensions installed:
+Built to stay fast.
 
-- **7TV Extension**: You can use [7TV for Chrome/Edge](https://chromewebstore.google.com/detail/7tv/ammjkodgmmoknidbanneddgankgfejfh).
-- **NipahTV Extension**: You can also use [NipahTV for Chrome](https://chromewebstore.google.com/detail/nipahtv/bjggmgekoncaaalaalhchepgkjoahjln).
+- Lightweight
+- Optimized for performance
+- Minimal memory usage
+- Fast startup
+- No unnecessary background processes
 
-✨ KickFa-extension works with **both 7TV and NipahTV**.  
-You can choose either one — there is no difference in functionality.
+---
 
-✅ Just make sure one of them is installed and enabled before using KickFa-extension on:
-- kick.com
-- dashboard.kick.com
-
-
-## 🌐 Supported Browsers
+# 🌐 Supported Browsers
 
 - Google Chrome
 - Microsoft Edge
-
 
 ---
 
 # 📥 Installation Instructions
 
-1. Download the latest `KickFa-extension.zip` from the [Releases](https://github.com/ASHY7z/KickFa-extension/releases) page.
-2. Extract the ZIP file to a folder on your computer.
-3. Follow the browser-specific instructions below.
+## 🟢 Google Chrome
 
+### Chrome Web Store
 
-## 🟢 For Google Chrome
+1. Install **KickFa** from the Chrome Web Store.
+2. Click **Add to Chrome**.
+3. (Optional) Pin the extension for quick access.
+4. Open **Kick.com**.
+5. Click the KickFa icon to begin customizing your experience.
 
-1. Download the latest version of KickFa-extension.
+### Manual Installation
+
+1. Download the latest release from the **Releases** page.
 2. Extract the downloaded ZIP file.
-3. Open Chrome and go to:
+3. Open Chrome and navigate to:
 
 ```
 chrome://extensions/
 ```
 
-4. Enable **Developer mode** from the top right corner.
+4. Enable **Developer mode**.
 5. Click **Load unpacked**.
-6. Select the extracted `KickFa-extension` folder.
-7. Make sure **7TV** or **NipahTV** is installed and enabled.
-8. Open Kick.com or dashboard.kick.com and refresh the page.
-
+6. Select the extracted **KickFa** folder.
+7. Open **Kick.com**.
 
 ---
 
-## 🔵 For Microsoft Edge
+## 🔵 Microsoft Edge
 
-1. Download the latest version of KickFa-extension.
-2. Extract the downloaded ZIP file.
-3. Open Edge and go to:
+### Edge Add-ons
+
+1. Install **KickFa** from the Microsoft Edge Add-ons Store.
+2. Click **Get**.
+3. (Optional) Pin the extension.
+4. Open **Kick.com**.
+5. Launch KickFa from the toolbar.
+
+### Manual Installation
+
+1. Download the latest release from the **Releases** page.
+2. Extract the ZIP archive.
+3. Open Microsoft Edge and navigate to:
 
 ```
 edge://extensions/
 ```
 
-4. Enable **Developer mode** from the bottom left corner.
+4. Enable **Developer mode**.
 5. Click **Load unpacked**.
-6. Select the extracted `KickFa-extension` folder.
-7. Confirm that **7TV** or **NipahTV** is installed and active.
-8. Open Kick.com or dashboard.kick.com and refresh the page.
-
+6. Select the extracted **KickFa** folder.
+7. Open **Kick.com**.
 
 ---
 
 # 🛠️ How To Use
 
-1. 🌐 Open Kick.com or dashboard.kick.com.
-2. 🧩 Open the KickFa-extension settings.
-3. 🔤 Select your preferred font.
-4. 🔄 Refresh the Kick page if needed.
+Getting started takes only a few seconds.
 
-The selected font will automatically apply to Kick chat messages.
+1. Open **Kick.com**.
+2. Click the **KickFa** icon in your browser toolbar.
+3. Enable the extension.
+4. Customize your preferred settings.
+5. Choose your favorite fonts.
+6. Configure playback options if desired.
 
+Most settings apply instantly without refreshing the page.
 
 ---
 
-# 💻 Technologies Used
+# ▶️ Playback
+
+KickFa's playback system helps you automatically return to the live broadcast whenever you fall behind.
+
+When the stream delay exceeds your configured threshold, KickFa can temporarily increase playback speed to catch up.
+
+Once you're back at the live edge, playback smoothly returns to normal speed.
+
+### Available options
+
+- Enable / Disable Playback Control
+- Catch-up Speed
+- Delay Threshold
+- Automatic Back to Live
+- Smooth Speed Recovery
+
+---
+
+# 🧩 Compatibility
+
+KickFa has been tested with:
+
+| Platform | Status |
+|----------|--------|
+| Kick.com | ✅ Supported |
+| Kick Dashboard | ✅ Supported |
+| 7TV | ✅ Fully Compatible |
+| NipahTV | ✅ Fully Compatible |
+| Chrome | ✅ Supported |
+| Microsoft Edge | ✅ Supported |
+
+---
+
+# 💻 Built With
 
 - JavaScript
-- HTML
-- CSS
+- HTML5
+- CSS3
 - Chrome Extension API
-- Web Fonts (WOFF2)
-
-
----
-
-# 🤝 Credits
-
-This project was created with inspiration and help from:
-
-https://github.com/MB-PieSec/Kick-Farsi-Font-Changer
-
-Some code ideas, structures, and implementation approaches were based on this project.
-
-🙏 Special thanks to **MB-PieSec** for creating the original project and sharing it with the community.
-
+- Manifest V3
 
 ---
 
-# 🔮 Future Plans
+# 🚀 Roadmap
 
-Possible future improvements:
+Future updates may include:
 
-- 🔤 Add more fonts
-- 🎨 Improve extension UI
-- ⚙️ Add more customization options
-- 🔄 Improve compatibility with future Kick updates
-
+- More customization options
+- Additional UI improvements
+- Theme customization
+- More quality-of-life tools
+- Performance optimizations
 
 ---
+
+## ❤️ Support
+
+If you enjoy using KickFa, consider giving the project a ⭐ on GitHub.
+
+Your support helps improve the extension and keeps development active.
+
 ---
+
+Made with ❤️ by **ASHY7z**
+
+
+
+
+‌
+
+---
+
 # 🚀 KickFa-extension ( فارسی )
 
-یک افزونه مرورگر که به کاربران Kick.com اجازه می‌دهد تجربه چت خود را با تغییر فونت پیام‌ها شخصی‌سازی کنند.
+KickFa یک افزونه مدرن برای مرورگر است که با ارائه ابزارهای قدرتمند شخصی‌سازی، کنترل هوشمند پخش و بهبود تجربه چت، استفاده از **Kick.com** را لذت‌بخش‌تر می‌کند.
 
-KickFa-extension امکان استفاده از فونت‌های فارسی و انگلیسی را در **چت Kick.com** و **dashboard.kick.com** فراهم می‌کند تا خوانایی پیام‌ها بهتر شود و کاربران بتوانند ظاهر چت خود را شخصی‌سازی کنند.
+این افزونه با تمرکز بر عملکرد بالا و سادگی طراحی شده است تا بدون ایجاد افت سرعت، کنترل بیشتری روی ظاهر و نحوه عملکرد Kick در اختیار شما قرار دهد و به‌صورت کاملاً یکپارچه با پلتفرم کار کند.
 
----
-
-# 📸 پیش‌نمایش
-
-تصاویر را اینجا اضافه کنید:
-
-### 💬 نمایش چت
-
-
-### ⚙️ تنظیمات افزونه
-
+چه در حال تماشای استریم باشید، چه مدیریت چت را بر عهده داشته باشید یا صرفاً در Kick گشت‌وگذار کنید، KickFa تجربه‌ای تمیزتر، سریع‌تر و شخصی‌تر را برای شما فراهم می‌کند.
 
 ---
 
-# ✨ قابلیت‌ها
+## 🎨 شخصی‌سازی چت
 
-- 🎨 تغییر فونت چت Kick.com
-- 🌐 پشتیبانی از فونت‌های فارسی و انگلیسی
-- ⚙️ تغییر آسان فونت از طریق تنظیمات افزونه
-- 📂 بارگذاری فونت‌ها از فایل‌های داخلی افزونه
-- ⚡ سبک و ساده
-- 💬 پشتیبانی از چت Kick.com و داشبورد Kick
-- 🔄 سازگار با سیستم‌های شخصی‌سازی چت Kick
+ظاهر چت Kick را مطابق سلیقه خود تغییر دهید.
 
-
----
-
-# 🔤 فونت‌های پشتیبانی شده
-
-فونت‌های فعلی:
-
-- Vazirmatn
-- Shabnam
-- IBM Plex Sans
-- Inter
-
-در نسخه‌های آینده ممکن است فونت‌های بیشتری اضافه شوند.
-
+- بیش از ۴ فونت فارسی
+- بیش از ۴ فونت انگلیسی
+- انتخاب مستقل فونت فارسی و انگلیسی
+- پیش‌نمایش زنده فونت‌ها
+- خوانایی بهتر برای پیام‌های فارسی و انگلیسی
+- تغییر سریع فونت‌ها
+- ذخیره خودکار تنظیمات
 
 ---
 
-# 📦 پیش‌نیازها
+## ⚙️ شخصی‌سازی
 
-قبل از نصب KickFa-extension، مطمئن شوید که یکی از افزونه‌های زیر را نصب کرده‌اید:
+Kick را دقیقاً همان‌طور که دوست دارید تنظیم کنید.
 
-- **افزونه 7TV**: می‌توانید از [7TV برای Chrome/Edge](https://chromewebstore.google.com/detail/7tv/ammjkodgmmoknidbanneddgankgfejfh) استفاده کنید.
-- **افزونه NipahTV**: همچنین می‌توانید از [NipahTV برای Chrome/Edge](https://chromewebstore.google.com/detail/nipahtv/bjggmgekoncaaalaalhchepgkjoahjln) استفاده کنید.
+- فعال یا غیرفعال کردن فوری KickFa
+- رابط کاربری مدرن و ساده
+- پشتیبانی از زبان فارسی و انگلیسی
+- پیش‌نمایش لحظه‌ای تنظیمات
+- ذخیره خودکار تمامی تنظیمات
 
-✨ KickFa-extension با **هر دو افزونه 7TV و NipahTV** کار می‌کند.
+---
 
-می‌توانید فقط یکی از آن‌ها را انتخاب کنید — از نظر عملکرد تفاوتی ندارند.
+## 🤝 سازگاری با افزونه‌ها
 
-✅ فقط مطمئن شوید یکی از این افزونه‌ها نصب و فعال باشد تا KickFa-extension روی موارد زیر کار کند:
+KickFa به گونه‌ای طراحی شده است که در کنار محبوب‌ترین افزونه‌های Kick بدون هیچ مشکلی کار کند.
 
-- kick.com
-- dashboard.kick.com
+سازگار با:
 
+- ✅ Kick.com
+- ✅ 7TV
+- ✅ NipahTV
 
-## 🌐 مرورگرهای پشتیبانی شده
+تمام قابلیت‌های شخصی‌سازی KickFa در کنار این افزونه‌ها به‌طور کامل قابل استفاده هستند و نیازی به تنظیمات اضافی نخواهید داشت.
+
+---
+
+## ⚡ عملکرد
+
+طراحی شده برای سرعت و کارایی.
+
+- سبک و کم‌حجم
+- بهینه‌سازی شده برای بهترین عملکرد
+- مصرف بسیار کم حافظه
+- اجرای سریع
+- بدون پردازش‌های غیرضروری در پس‌زمینه
+
+---
+
+# 🌐 مرورگرهای پشتیبانی‌شده
 
 - Google Chrome
 - Microsoft Edge
-
 
 ---
 
 # 📥 راهنمای نصب
 
-1. فایل `KickFa-extension.zip` را از صفحه [Releases](https://github.com/ASHY7z/KickFa-extension/releases) دانلود کنید.
-2. فایل ZIP را Extract کنید.
-3. دستورالعمل‌های مربوط به مرورگر خود را دنبال کنید.
+## 🟢 Google Chrome
 
-## 🟢 نصب در Google Chrome
+### نصب از Chrome Web Store
 
-1. آخرین نسخه KickFa-extension را دانلود کنید.
-2. فایل ZIP دانلود شده را Extract کنید.
-3. در مرورگر Chrome وارد آدرس زیر شوید:
+1. افزونه **KickFa** را از Chrome Web Store نصب کنید.
+2. روی **Add to Chrome** کلیک کنید.
+3. (اختیاری) افزونه را به نوار ابزار مرورگر سنجاق (Pin) کنید.
+4. وارد **Kick.com** شوید.
+5. روی آیکون KickFa کلیک کرده و تنظیمات دلخواه خود را اعمال کنید.
 
-```
+### نصب دستی
+
+1. آخرین نسخه را از صفحه **Releases** دانلود کنید.
+2. فایل ZIP را استخراج (Extract) کنید.
+3. مرورگر Chrome را باز کرده و وارد آدرس زیر شوید:
+
+```text
 chrome://extensions/
 ```
 
-4. گزینه **Developer mode** را از بالا سمت راست فعال کنید.
+4. گزینه **Developer mode** را فعال کنید.
 5. روی **Load unpacked** کلیک کنید.
-6. پوشه استخراج شده `KickFa-extension` را انتخاب کنید.
-7. مطمئن شوید **7TV** یا **NipahTV** نصب و فعال است.
-8. وارد Kick.com یا dashboard.kick.com شوید و صفحه را Refresh کنید.
-
+6. پوشه استخراج‌شده **KickFa** را انتخاب کنید.
+7. وارد **Kick.com** شوید.
 
 ---
 
-## 🔵 نصب در Microsoft Edge
+## 🔵 Microsoft Edge
 
-1. آخرین نسخه KickFa-extension را دانلود کنید.
-2. فایل ZIP را Extract کنید.
-3. در Edge وارد آدرس زیر شوید:
+### نصب از Microsoft Edge Add-ons
 
-```
+1. افزونه **KickFa** را از فروشگاه Microsoft Edge Add-ons نصب کنید.
+2. روی **Get** کلیک کنید.
+3. (اختیاری) افزونه را به نوار ابزار مرورگر سنجاق کنید.
+4. وارد **Kick.com** شوید.
+5. افزونه KickFa را از نوار ابزار اجرا کنید.
+
+### نصب دستی
+
+1. آخرین نسخه را از صفحه **Releases** دانلود کنید.
+2. فایل ZIP را استخراج کنید.
+3. مرورگر Microsoft Edge را باز کرده و وارد آدرس زیر شوید:
+
+```text
 edge://extensions/
 ```
 
-4. گزینه **Developer mode** را از پایین سمت چپ فعال کنید.
+4. گزینه **Developer mode** را فعال کنید.
 5. روی **Load unpacked** کلیک کنید.
-6. پوشه استخراج شده `KickFa-extension` را انتخاب کنید.
-7. مطمئن شوید **7TV** یا **NipahTV** نصب و فعال است.
-8. وارد Kick.com یا dashboard.kick.com شوید و صفحه را Refresh کنید.
-
+6. پوشه استخراج‌شده **KickFa** را انتخاب کنید.
+7. وارد **Kick.com** شوید.
 
 ---
-
 
 # 🛠️ نحوه استفاده
 
-1. 🌐 وارد Kick.com یا dashboard.kick.com شوید.
-2. 🧩 تنظیمات KickFa-extension را باز کنید.
-3. 🔤 فونت مورد نظر خود را انتخاب کنید.
-4. 🔄 در صورت نیاز صفحه Kick را Refresh کنید.
+شروع کار با KickFa تنها چند ثانیه زمان می‌برد.
 
-فونت انتخاب شده به صورت خودکار روی پیام‌های چت Kick اعمال خواهد شد.
+1. وارد **Kick.com** شوید.
+2. روی آیکون **KickFa** در نوار ابزار مرورگر کلیک کنید.
+3. افزونه را فعال کنید.
+4. تنظیمات دلخواه خود را اعمال کنید.
+5. فونت‌های موردنظر را انتخاب کنید.
+6. در صورت نیاز، تنظیمات مربوط به Playback را شخصی‌سازی کنید.
 
+اکثر تنظیمات بدون نیاز به رفرش کردن صفحه به‌صورت لحظه‌ای اعمال می‌شوند.
 
 ---
 
-# 💻 تکنولوژی‌های استفاده شده
+# ▶️ کنترل پخش (Playback)
+
+سیستم هوشمند Playback در KickFa کمک می‌کند همیشه به پخش زنده نزدیک بمانید.
+
+اگر به هر دلیلی (مانند توقف استریم یا بافر شدن) از پخش زنده عقب بمانید، KickFa می‌تواند به‌صورت خودکار سرعت پخش را افزایش دهد تا دوباره به لایو برسید.
+
+پس از رسیدن به پخش زنده، سرعت پخش به‌آرامی به حالت عادی بازمی‌گردد.
+
+### تنظیمات قابل شخصی‌سازی
+
+- فعال یا غیرفعال کردن کنترل Playback
+- تنظیم سرعت جبران (Catch-up Speed)
+- تعیین میزان تأخیر برای شروع جبران (Delay Threshold)
+- بازگشت خودکار به حالت Live
+- بازگشت نرم و تدریجی سرعت به حالت عادی
+
+---
+
+# 🧩 سازگاری
+
+KickFa با موارد زیر تست شده است:
+
+| پلتفرم | وضعیت |
+| ------- | ------ |
+| Kick.com | ✅ پشتیبانی می‌شود |
+| Kick Dashboard | ✅ پشتیبانی می‌شود |
+| 7TV | ✅ سازگاری کامل |
+| NipahTV | ✅ سازگاری کامل |
+| Google Chrome | ✅ پشتیبانی می‌شود |
+| Microsoft Edge | ✅ پشتیبانی می‌شود |
+
+---
+
+# 💻 ساخته شده با
 
 - JavaScript
-- HTML
-- CSS
+- HTML5
+- CSS3
 - Chrome Extension API
-- Web Fonts (WOFF2)
-
-
----
-
-# 🤝 تشکر و منابع
-
-این پروژه با الهام و کمک از پروژه زیر ساخته شده است:
-
-https://github.com/MB-PieSec/Kick-Farsi-Font-Changer
-
-بخشی از ایده‌ها، ساختار کد و روش‌های پیاده‌سازی با الهام از این پروژه استفاده شده است.
-
-🙏 تشکر ویژه از **MB-PieSec** برای ساخت پروژه اصلی و به اشتراک گذاشتن آن.
-
+- Manifest V3
 
 ---
 
-# 🔮 برنامه‌های آینده
+# 🚀 برنامه‌های آینده
 
-امکاناتی که ممکن است در آینده اضافه شوند:
+در بروزرسانی‌های آینده ممکن است قابلیت‌های زیر اضافه شوند:
 
-- 🔤 اضافه کردن فونت‌های بیشتر
-- 🎨 بهبود رابط کاربری افزونه
-- ⚙️ اضافه کردن گزینه‌های شخصی‌سازی بیشتر
-- 🔄 بهبود سازگاری با بروزرسانی‌های آینده Kick
-
+- امکانات شخصی‌سازی بیشتر
+- بهبود رابط کاربری
+- شخصی‌سازی بیشتر ظاهر افزونه
+- ابزارهای کاربردی جدید برای Kick
+- بهینه‌سازی بیشتر عملکرد
 
 ---
 
-Made with ❤️ by ASHY7z
+## ❤️ حمایت از پروژه
+
+اگر از KickFa خوشتان آمده است، با دادن یک ⭐ به پروژه در GitHub از توسعه آن حمایت کنید.
+
+حمایت شما باعث می‌شود توسعه KickFa با سرعت بیشتری ادامه پیدا کند.
+
+---
+
+ساخته شده با ❤️ توسط **ASHY7z**
